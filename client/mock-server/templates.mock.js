@@ -199,6 +199,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fechaInicio',
           etiqueta: 'Fecha de inicio',
+          pregunta: '¿Cuándo inicia la práctica?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -206,6 +207,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fechaFin',
           etiqueta: 'Fecha de finalización',
+          pregunta: '¿Cuándo termina la práctica?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -213,6 +215,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'horasSemanales',
           etiqueta: 'Horas semanales',
+          pregunta: '¿Cuántas horas por semana dedicarás?',
           tipo: 'number',
           requerido: true,
           validaciones: { min: 10, max: 40 },
@@ -229,6 +232,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'declaracion',
           etiqueta: 'Declaración',
+          pregunta: 'Confirma tu declaración',
           tipo: 'checkbox',
           requerido: true,
           textoLegal:
@@ -340,6 +344,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'profesor',
           etiqueta: 'Profesor de la asignatura',
+          pregunta: '¿Qué profesor dicta la asignatura?',
           tipo: 'text',
           requerido: true,
           validaciones: { min: 3, max: 60 },
@@ -361,6 +366,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'creditos',
           etiqueta: 'Créditos de la asignatura',
+          pregunta: '¿Cuántos créditos tiene la asignatura?',
           tipo: 'number',
           requerido: true,
           validaciones: { min: 1, max: 8 },
@@ -377,6 +383,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'conforme',
           etiqueta: 'Conformidad',
+          pregunta: 'Confirma que estás conforme',
           tipo: 'checkbox',
           requerido: true,
           textoLegal: 'Entiendo que el retiro es definitivo y que la asignatura no se reflejará en mi índice del semestre.',
@@ -471,6 +478,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'copias',
           etiqueta: 'Copias requeridas',
+          pregunta: '¿Cuántas copias necesitas?',
           tipo: 'number',
           requerido: true,
           validaciones: { min: 1, max: 5 },
@@ -478,6 +486,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'veracidad',
           etiqueta: 'Declaración',
+          pregunta: 'Confirma tu declaración',
           tipo: 'checkbox',
           requerido: true,
           textoLegal: 'Declaro que los datos suministrados son veraces y que usaré la certificación solo para el fin indicado.',
@@ -545,6 +554,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'grupoActual',
           etiqueta: 'Grupo actual',
+          pregunta: '¿En qué grupo estás?',
           tipo: 'text',
           requerido: true,
           placeholder: 'Ej: 1IF-141',
@@ -553,6 +563,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'grupoSolicitado',
           etiqueta: 'Grupo solicitado',
+          pregunta: '¿A qué grupo quieres pasar?',
           tipo: 'text',
           requerido: true,
           placeholder: 'Ej: 1IF-142',
@@ -574,6 +585,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fechaEfectiva',
           etiqueta: 'Fecha a partir de la cual aplica',
+          pregunta: '¿Desde qué fecha aplicaría el cambio?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -700,6 +712,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'veracidad',
           etiqueta: 'Declaración',
+          pregunta: 'Confirma tu declaración',
           tipo: 'checkbox',
           requerido: true,
           textoLegal: 'Declaro que los datos suministrados son veraces y que usaré la constancia solo para el fin indicado.',
@@ -769,6 +782,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fechaInicio',
           etiqueta: 'Fecha de inicio',
+          pregunta: '¿Desde qué fecha necesitas el permiso?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -776,6 +790,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fechaFin',
           etiqueta: 'Fecha de finalización',
+          pregunta: '¿Hasta qué fecha necesitas el permiso?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -817,6 +832,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'declaracion',
           etiqueta: 'Declaración',
+          pregunta: 'Confirma tu compromiso',
           tipo: 'checkbox',
           requerido: true,
           textoLegal: 'Me comprometo a reponer las clases que no sean cubiertas durante mi ausencia, según el reglamento.',
@@ -887,6 +903,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fechaInicio',
           etiqueta: 'Fecha de inicio',
+          pregunta: '¿Cuándo inician tus vacaciones?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -894,6 +911,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fechaFin',
           etiqueta: 'Fecha de finalización',
+          pregunta: '¿Cuándo terminan tus vacaciones?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -925,6 +943,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'conforme',
           etiqueta: 'Conformidad',
+          pregunta: 'Confirma que estás conforme',
           tipo: 'checkbox',
           requerido: true,
           textoLegal: 'Confirmo que entregaré mis asuntos pendientes antes de iniciar las vacaciones.',
@@ -995,6 +1014,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'fecha',
           etiqueta: 'Fecha',
+          pregunta: '¿Qué día necesitas el espacio?',
           tipo: 'date',
           requerido: true,
           validaciones: { reglaTemporal: 'futuras', soloDiasHabiles: true },
@@ -1002,6 +1022,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'horaInicio',
           etiqueta: 'Hora de inicio',
+          pregunta: '¿A qué hora inicia la actividad?',
           tipo: 'text',
           requerido: true,
           placeholder: 'Ej: 14:00',
@@ -1010,6 +1031,7 @@ export const MOCK_TEMPLATE_DETAILS = [
         {
           id: 'horaFin',
           etiqueta: 'Hora de finalización',
+          pregunta: '¿A qué hora termina la actividad?',
           tipo: 'text',
           requerido: true,
           placeholder: 'Ej: 16:30',
