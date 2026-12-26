@@ -25,5 +25,9 @@
     "pg": "^8.23.1",
     "prisma": "^7.10.1",
     "puppeteer-core": "^25.14.0"
+  },
+  "overrides": {
+    "mysql2": "^3.27.0",
+    "effect": "^3.22.6"
   }
 }
