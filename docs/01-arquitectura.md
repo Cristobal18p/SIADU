@@ -46,7 +46,7 @@ SIADU/
 ├── client/                          ← Frontend (React con Vite)
 │   ├── index.html
 │   ├── vite.config.js
-│   ├── mock-server/                 ← API simulada con datos ficticios (npm run dev:mocks)
+│   ├── mock-server/                 ← API simulada con datos ficticios (npm run dev:mocks y demo)
 │   ├── public/                      ← Favicon y logos institucionales (logos/)
 │   └── src/
 │       ├── main.jsx

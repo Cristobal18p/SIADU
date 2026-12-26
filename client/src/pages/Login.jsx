@@ -8,6 +8,7 @@ import Field from '../components/ui/Field'
 import { LOGO_UP, LOGO_FIEC } from '../utils/logos'
 import facultadBg from '../assets/images/fiec_facultad.webp'
 import authApi from '../api/auth.api'
+import AccesoDemo from '../components/demo/AccesoDemo'
 
 const ESTAMENTOS = [
   { id: 'estudiante', label: 'Estudiante', short: 'Estudiante', icon: GraduationCap },
@@ -51,17 +52,17 @@ export default function Login({ onLogin }) {
     document.getElementById('password')?.focus()
   }
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
     e.preventDefault()
+    entrar({ identificador: identifier, password, estamento })
+  }
+
+  const entrar = async (credenciales) => {
     setError(null)
     setLoading(true)
 
     try {
-      const response = await authApi.login({
-        identificador: identifier,
-        password,
-        estamento,
-      })
+      const response = await authApi.login(credenciales)
 
       if (onLogin) {
         onLogin(response.usuario)
@@ -139,6 +140,8 @@ export default function Login({ onLogin }) {
               Ingresa con tus credenciales institucionales.
             </p>
           </header>
+
+          {import.meta.env.MODE === 'demo' && <AccesoDemo disabled={loading} onEntrar={entrar} />}
 
           {error && (
             <div id="login-error" role="alert" className="mb-5 p-3 bg-rose-50 border border-rose-200 text-rose-700 text-sm rounded-lg flex items-center gap-2">
