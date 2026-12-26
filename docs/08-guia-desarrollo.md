@@ -233,6 +233,8 @@ Las variables van en `ecosystem.config.js`, copia local de `ecosystem.config.exa
 
 `npm run dev:mocks` (dentro de `client/`) levanta la interfaz con la API simulada del contrato (`client/mock-server/`) y datos ficticios. Las cuentas de prueba están en `client/mock-server/roles.mock.js`; por ejemplo, la cédula `9-000-0001` con la contraseña `admin` entra con los tres roles.
 
+`npm run dev:demo` usa la misma API simulada, pero dentro del navegador.
+
 Con `npm run dev`, el cliente envía `/api` al servidor en `http://localhost:7001` (proxy de `client/vite.config.js`); si no hay servidor, la interfaz lo avisa.
 
 ---

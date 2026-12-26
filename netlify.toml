@@ -1,0 +1,23 @@
+# Demo pública: solo el cliente, con la API simulada en el navegador
+[build]
+  base = "client"
+  command = "npm run build:demo"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# Rutas de la SPA
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # La demo no debe aparecer en buscadores como si fuera el portal oficial
+    X-Robots-Tag = "noindex"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
