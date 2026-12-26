@@ -30,6 +30,8 @@ El núcleo del sistema es un **constructor visual de documentos controlado**: la
   <img src="docs/img/editor.webp" alt="Constructor visual: el oficio con sus variables y el panel de campos del formulario" width="100%">
 </p>
 
+**[Ver demo en línea](https://siadu-fiec-demo.netlify.app)**
+
 ## ¿Cómo funciona?
 
 ### 1. El administrador diseña la plantilla
@@ -73,6 +75,21 @@ Al completarse el flujo, el oficio sale en **PDF**, generado en el momento con l
 | **Solicitante** | Estudiantes y personal que piden un trámite desde el celular o el computador y descargan su documento aprobado. |
 | **Aprobador** | Autoridades que revisan y firman las solicitudes de su escuela o departamento. |
 | **Administrador** | Diseña las plantillas, define los flujos de aprobación y gestiona los catálogos. |
+
+## Instalación
+
+Requiere **Node.js 24 o superior**.
+
+```bash
+git clone https://github.com/Cristobal18p/SIADU.git
+cd SIADU/client
+npm install
+npm run dev:demo
+```
+
+Abre la demo en tu equipo, con datos ficticios y sin base de datos.
+
+Para usar el sistema completo con PostgreSQL y Supabase, sigue la [guía de instalación](docs/08-guia-desarrollo.md#9-instalación-y-configuración).
 
 ## Licencia
 
