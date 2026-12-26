@@ -26,12 +26,45 @@
 
 El núcleo del sistema es un **constructor visual de documentos controlado**: las autoridades y administradores diseñan cualquier plantilla institucional con la certeza de que el formato, la tipografía y los membretes serán exactamente los mismos al emitirse.
 
+<p align="center">
+  <img src="docs/img/editor.webp" alt="Constructor visual: el oficio con sus variables y el panel de campos del formulario" width="100%">
+</p>
+
 ## ¿Cómo funciona?
 
-1. **Diseño de plantillas.** El administrador redacta la plantilla e inserta campos variables: datos del estudiante, fechas, motivos y sellos de firma.
-2. **Formularios autogenerados.** El sistema lee las variables de la plantilla y genera el formulario web del solicitante, sin programar pantallas distintas para cada trámite.
-3. **Flujo de aprobación.** La solicitud pasa en orden por los cargos que corresponden (director, decano, secretaría), y cada aprobador la valida con su firma autorizada.
-4. **Documento oficial.** Al completarse el flujo, el solicitante descarga el oficio en **PDF**, generado en el momento con los datos de la solicitud y las firmas. Los PDF no se guardan: solo se conservan los datos de la solicitud.
+### 1. El administrador diseña la plantilla
+
+Redacta el oficio en el constructor (imagen de arriba) e inserta variables: datos del estudiante, fechas, motivos y el bloque de firmas. También define quién puede pedirlo y qué cargos lo aprueban.
+
+### 2. El sistema genera el formulario
+
+Las variables de la plantilla se convierten en el formulario web del solicitante, con sus validaciones, sin programar una pantalla por trámite. Los datos del perfil se completan solos.
+
+<p align="center">
+  <img src="docs/img/formulario.webp" alt="Formulario de Práctica Profesional generado a partir de la plantilla" width="85%">
+</p>
+
+### 3. Las autoridades revisan y firman
+
+La solicitud pasa en orden por los cargos que corresponden (director, decano, secretaría). Cada aprobador ve el documento tal como quedará y lo aprueba o lo rechaza con un comentario.
+
+<p align="center">
+  <img src="docs/img/revision.webp" alt="Revisión de una solicitud: ruta de aprobación, documento con marca de agua y botones para aprobar o rechazar" width="85%">
+</p>
+
+### 4. El solicitante descarga el documento oficial
+
+Al completarse el flujo, el oficio sale en **PDF**, generado en el momento con los datos de la solicitud y las firmas. Los PDF no se guardan: solo se conservan los datos de la solicitud.
+
+<p align="center">
+  <img src="docs/img/documento-aprobado.webp" alt="Solicitud aprobada con las firmas de los dos aprobadores y el botón para descargar el PDF" width="85%">
+</p>
+
+## Más pantallas
+
+| Acceso | Panel del administrador |
+|:------:|:-----------------------:|
+| <img src="docs/img/login.webp" alt="Inicio de sesión con los accesos de la demo"> | <img src="docs/img/inicio-admin.webp" alt="Panel del administrador con el resumen de plantillas"> |
 
 ## Quiénes lo usan
 
@@ -40,46 +73,6 @@ El núcleo del sistema es un **constructor visual de documentos controlado**: la
 | **Solicitante** | Estudiantes y personal que piden un trámite desde el celular o el computador y descargan su documento aprobado. |
 | **Aprobador** | Autoridades que revisan y firman las solicitudes de su escuela o departamento. |
 | **Administrador** | Diseña las plantillas, define los flujos de aprobación y gestiona los catálogos. |
-
-## Probarlo en un minuto (sin base de datos)
-
-El cliente trae una API simulada del contrato con datos ficticios. Con Node.js 24:
-
-```bash
-cd client
-npm install
-npm run dev:mocks
-```
-
-Abre `http://localhost:5173` y entra con la cédula `9-000-0001` y la contraseña `admin` (estamento *Estudiante*): esa cuenta tiene los tres roles. Las demás cuentas de prueba están en `client/mock-server/roles.mock.js`.
-
-## Ejecutarlo completo
-
-1. **Base de datos:** crea un proyecto en Supabase y ejecuta los scripts de `database/scripts/` en el orden de [`docs/08-guia-desarrollo.md`](docs/08-guia-desarrollo.md) §9. El repositorio trae la estructura (tablas, triggers, vistas y roles); los datos los carga quien instala.
-2. **Configuración:** copia `ecosystem.config.example.js` a `ecosystem.config.js` y completa las variables.
-3. **Instalar y compilar:** `npm run install:all` y luego `npm run build:client`.
-4. **Arrancar:** `npm run dev` (con PM2, en `http://localhost:7001`) o `npm start`.
-
-En producción se despliega con Docker: la imagen incluye Chromium para generar el PDF ([`docs/09-despliegue.md`](docs/09-despliegue.md)).
-
-## Documentación
-
-| Documento | Contenido |
-|:----------|:----------|
-| [`01-arquitectura`](docs/01-arquitectura.md) | Stack, estructura de carpetas y flujo de conexión. |
-| [`02-requerimientos`](docs/02-requerimientos.md) | Objetivo, roles y requerimientos. |
-| [`03-constructor-documentos`](docs/03-constructor-documentos.md) | El editor de plantillas y los datos automáticos. |
-| [`04-listas-triggers`](docs/04-listas-triggers.md) | Las reglas que aplica la propia base de datos. |
-| [`05-arquitectura_modular`](docs/05-arquitectura_modular.md) | Módulos del backend y del frontend. |
-| [`06-motor-documentos-oficiales`](docs/06-motor-documentos-oficiales.md) | Cómo se arma el documento y el PDF. |
-| [`07-pantallas`](docs/07-pantallas.md) | Ciclo del trámite, reglas del flujo y pantallas. |
-| [`08-guia-desarrollo`](docs/08-guia-desarrollo.md) | Reglas de negocio, seguridad, instalación y pruebas. |
-| [`09-despliegue`](docs/09-despliegue.md) | Imagen de Docker, variables, publicación y problemas frecuentes. |
-| [`api/`](docs/api) | Contrato OpenAPI, fuente de verdad entre frontend y backend. |
-
-## Equipo de desarrollo
-
-Desarrollado por **Cristobal Prados** ([@cristobal18p](https://github.com/cristobal18p)), con la colaboración de Carlos González ([@code-carlos12](https://github.com/code-carlos12)).
 
 ## Licencia
 

@@ -166,7 +166,7 @@ export const MOCK_TEMPLATE_DETAILS = [
           tipo: 'text',
           requerido: true,
           placeholder: 'nombre@empresa.com',
-          validaciones: { max: 40, patron: '^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$' },
+          validaciones: { max: 40 },
         },
         {
           id: 'area',
@@ -1005,7 +1005,7 @@ export const MOCK_TEMPLATE_DETAILS = [
           tipo: 'text',
           requerido: true,
           placeholder: 'Ej: 14:00',
-          validaciones: { max: 5, patron: '^([01]\\d|2[0-3]):[0-5]\\d$' },
+          validaciones: { max: 5 },
         },
         {
           id: 'horaFin',
@@ -1013,7 +1013,7 @@ export const MOCK_TEMPLATE_DETAILS = [
           tipo: 'text',
           requerido: true,
           placeholder: 'Ej: 16:30',
-          validaciones: { max: 5, patron: '^([01]\\d|2[0-3]):[0-5]\\d$' },
+          validaciones: { max: 5 },
         },
         {
           id: 'asistentes',

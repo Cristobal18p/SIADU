@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "dev:mocks": "vite --mode mocks",
+    "dev:demo": "vite --mode demo",
     "build": "vite build",
+    "build:demo": "vite build --mode demo",
     "preview": "vite preview"
   },
   "dependencies": {
